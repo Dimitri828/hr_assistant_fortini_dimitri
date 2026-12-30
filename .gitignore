@@ -1,0 +1,21 @@
+# File di configurazione con dati riservati
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambienti virtuali
+.venv/
+venv/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Database ChromaDB
+chroma_db/
+
+# File temporanei
+.DS_Store
+Thumbs.db
